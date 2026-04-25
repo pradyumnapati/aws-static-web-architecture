@@ -6,6 +6,7 @@ This repository contains the application assets and security configurations for 
 ## Repository Structure
 To maintain a strict separation of concerns, the application source code is isolated from the cloud infrastructure security policies.
 
+```
 ├── aws-policies/       # Infrastructure security and access control configurations 
 │   ├── iam_least_privilege_policy.json   # Admin policy restricting write/delete access 
 │   └── s3_bucket_policy.json             # Bucket policy allowing public read access 
@@ -14,6 +15,7 @@ To maintain a strict separation of concerns, the application source code is isol
 ├── contact.html        # Web views 
 ├── hours.html          # Web views 
 └── index.html          # Application entry point
+```
 
 
 ## Security & Deployment Strategy
